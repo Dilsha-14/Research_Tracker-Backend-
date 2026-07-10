@@ -43,16 +43,14 @@ public class AuthController {
 
     // DTOs
     static class LoginRequest {
-        public String username;
-        public String password;
-        public Object getUsername() {
-            // TODO Auto-generated method stub
-            throw new UnsupportedOperationException("Unimplemented method 'getUsername'");
-        }
-        public Object getPassword() {
-            // TODO Auto-generated method stub
-            throw new UnsupportedOperationException("Unimplemented method 'getPassword'");
-        }
+        private String username;
+        private String password;
+
+        public String getUsername() { return username; }
+        public void setUsername(String username) { this.username = username; }
+
+        public String getPassword() { return password; }
+        public void setPassword(String password) { this.password = password; }
     }
     static class JwtAuthenticationResponse {
         public String accessToken;
